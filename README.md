@@ -128,44 +128,11 @@ javac -version
 
 ---
 
-## Getting Started
-
 ### 1. Clone the repository
 
 ```bash
 git clone https://github.com/mustakkhan-dev/java-ecosystem.git
 ```
-
-## Project Structure
-
-Currently, the repository uses a flat layout so each Java source file can be located and executed immediately:
-
-```text
-.
-├── FirstProgram.java ... SixthProgram.java              # Language basics & strings
-├── Factorial.java, Fibonacci.java                       # Math & recursion
-├── MaxElementArray.java ... ValidParentheses.java       # Linear data structures
-├── BinarySearch.java ... RadixSort.java                 # Searching & sorting
-├── BinarySearchTree.java ... LongestCommonSubsequence.java  # Trees, graphs & DP
-├── OopsDemo.java                                        # OOP pillars
-├── ExceptionHandlingDemo.java                           # Exception handling
-├── FileReadWriteDemo.java                               # File I/O (NIO.2)
-└── README.md
-```
-
----
-
-## Contributing
-
-Contributions are welcome—whether adding new Java programs, improving existing implementations, fixing bugs, or introducing examples in Java-related languages.
-
-1. Fork the repository.
-2. Create a feature branch (`git checkout -b feat/add-program-name`).
-3. Ensure your code compiles cleanly and follows consistent naming and formatting conventions.
-4. Update `README.md` with your new file and a brief description.
-5. Commit your changes and open a Pull Request.
-
----
 
 ## License
 
