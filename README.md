@@ -133,34 +133,8 @@ javac -version
 ### 1. Clone the repository
 
 ```bash
-git clone 
+git clone https://github.com/mustakkhan-dev/java-ecosystem.git
 ```
-
-### 2. Compile and run a program
-
-```bash
-javac ProgramName.java
-java ProgramName
-```
-
-**Example:**
-
-```bash
-javac DijkstraShortestPath.java
-java DijkstraShortestPath
-```
-
-### 3. Run directly without a separate compile step (JDK 11+)
-
-```bash
-java ProgramName.java
-```
-
-> **Tip:** To remove generated `.class` files after running:
-> - **macOS / Linux:** `rm -f *.class`
-> - **Windows (PowerShell):** `Remove-Item *.class`
-
----
 
 ## Project Structure
 
