@@ -133,8 +133,7 @@ javac -version
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-name>
+git clone 
 ```
 
 ### 2. Compile and run a program
